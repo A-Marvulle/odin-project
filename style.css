@@ -6,6 +6,7 @@
 
 html {
     scroll-behavior: smooth;
+    font-family: "Roboto";
 }
 
 body,
@@ -199,3 +200,9 @@ header {
     min-height: 150px;
 }
 /* ========== END CTA ========== */
+
+/* ========== INIT FOOTER ========== */
+footer {
+    padding: 2rem 0;
+}
+/* ========== END FOOTER ========== */
