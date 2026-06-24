@@ -4,8 +4,36 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Rock Paper Scissors - Odin Project</title>
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        />
     </head>
     <body>
+        <main class="container center">
+            <h1>Rock Paper Scissors</h1>
+            <h2>Round: <span id="displayRoundNumber"></span></h2>
+            <div class="grid">
+                <div>
+                    <h3>You</h3>
+                     <p>Last Choice: <span id="displayHumanChoice">-</span></span>
+                     <p>Score <span id="displayHumanScore">0</span></span>
+                </div>
+                <div>
+                    <h3>Computer</h3>
+                    <p>Last Choice: <span id="displayComputerChoice"> - <span/></p>
+                    <p>Score <span id="displayComputerChoice">0</span></p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <button onclick="playGame('rock')">Rock</button>
+                <button onclick="playGame('paper')">Paper</button>
+                <button onclick="playGame('scissor')">Scissors</button>
+            </div>
+
+            <h4 id="displayWinner"></h4>
+        </main>
         <script src="/main.js"></script>
     </body>
 </html>
