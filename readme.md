@@ -1,3 +1,3 @@
-# ODIN PROJECT
+# CALCULATOR
 
-Each branch will be a project
+Create a calculator that can perform basic arithmetic operations.
