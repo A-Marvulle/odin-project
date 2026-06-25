@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Etch-A-Sketch</title>
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body class="container">
+        <header>
+            <h1>Etch A Sketch</h1>
+        </header>
+        <main>
+            <input
+                id="gridSize"
+                type="range"
+                min="2"
+                max="100"
+                value="10"
+                step="2"
+            />
+            <p>Value: <output id="gridSizeValue"></output></p>
+
+            <input type="checkbox" id="eraseMode" /><label for="eraseMode"
+                >Erase Mode</label
+            >
+
+            <div id="grid" class="grid"></div>
+        </main>
+
+        <script src="/main.js"></script>
+    </body>
+</html>
