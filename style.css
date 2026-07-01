@@ -1,0 +1,27 @@
+.calculator {
+    max-width: 400px;
+    border-radius: 12px;
+    padding: 8px;
+    border: 1px solid #e3e3e3;
+}
+
+.calculator__display {
+    border: 1px solid currentColor;
+    padding: 4px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.calculator__buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.calculator__buttons .col-2 {
+    grid-column: span 2;
+}
+
+.calculator__buttons button {
+    width: 100%;
+}
