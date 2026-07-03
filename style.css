@@ -9,28 +9,59 @@
 ul {
     list-style: none;
 }
-
+a {
+    text-decoration: none;
+    color: inherit;
+}
 ul > li {
     padding: 0;
 }
-
 body {
     width: 100%;
     height: 100vh;
     overflow: hidden;
 }
-
 main {
     display: grid;
     height: 100%;
-    gap: 4rem;
     grid-template-columns: 15% 85%;
 }
-
 aside {
     background: #0075d5;
     color: #f0f0f0;
-    padding: 1rem;
+    padding: 0 1rem;
+}
+article > section {
+    padding: 0 4rem;
+}
+
+h1 {
+    margin: 0;
+    padding: 2rem 0;
+}
+.user__img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+.user__name {
+    font-size: 1rem;
+}
+.btn-primary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    color: #f0f0f0;
+    background: #0075d5;
+    border-radius: 4px;
+    transition: 0.3s all;
+}
+.btn-primary:hover,
+.btn-primary:active,
+.btn-primary:focus-visible {
+    filter: brightness(100%) invert(1);
 }
 
 .nav__list {
@@ -39,7 +70,6 @@ aside {
     flex-direction: column;
     gap: 0.5rem;
 }
-
 .nav__item {
     display: flex;
     flex-direction: row;
@@ -51,8 +81,68 @@ aside {
     transition: 0.3s all;
     border-bottom: 2px solid transparent;
 }
-
 .nav__item:hover {
     cursor: pointer;
     border-bottom-color: currentColor;
+}
+
+.page__header {
+    background: #f0f0f0;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+.search__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+    padding-bottom: 2rem;
+}
+.search__bar {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    width: 60%;
+}
+.search__bar input {
+    padding: 0.8rem 0.6rem;
+    width: 100%;
+    border-radius: 25px;
+    border: none;
+    outline: none !important;
+}
+.search__container-user {
+    gap: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.search__container-user.user img {
+    width: 45px;
+    height: 45px;
+}
+.page__header-user-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.page__header-user-flex .page__header-user {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+.page__header-user-flex .page__header-user span {
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+}
+.page__header-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
 }
