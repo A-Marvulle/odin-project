@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dashboard</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+    </head>
+    <body>
+        <main>
+            <aside>
+                <h1 class="title">
+                    <span class="subtitle">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    </span>
+                    Dashboard
+                </h1>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-house"></i>Home
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-user"></i>
+                                Profile
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-message"></i>
+                                Messages
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-clock"></i>
+                                History
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-list"></i>
+                                Tasks
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-users"></i>
+                                Communities
+                            </span>
+                        </li>
+                    </ul>
+                    <ul class="nav__list nav__list-nd">
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-gear"></i>
+                                Settings
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-headset"></i>
+                                Support
+                            </span>
+                        </li>
+                        <li class="nav__item">
+                            <span class="nav__icon">
+                                <i class="fa-solid fa-shield"></i>
+                                Privacy
+                            </span>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <article>
+                <section class="page__header">
+                    <div class="search__container">
+                        <div class="search__bar">
+                            <i class="fa-solid fa-search"></i>
+                            <input type="text" placeholder="Search..." />
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-bell"></i>
+                            <img />
+                            <h2>User Name</h2>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="page__header-user">
+                            <h2>
+                                <span>Hi there,</span>
+                                User (@user)
+                            </h2>
+                        </div>
+                        <div class="page__header-actions">
+                            <a>New</a>
+                            <a>Upload</a>
+                            <a>Share</a>
+                        </div>
+                    </div>
+                </section>
+                <section class="page__body">
+                    <div class="page__body-projects">
+                        <h2>Projects</h2>
+                        <div class="card__projects">
+                            <h3 class="card__projects-title">Project</h3>
+                            <p class="card__projects-text">Text</p>
+                            <div class="card__projects-actions">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-eye"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="page__body-annoucements">
+                        <h2>Announcements</h2>
+                        <div class="card__annoucements-wrapper">
+                            <div class="card__annoucements">
+                                <h3 class="card__annoucements-title">Title</h3>
+                                <p class="card__annoucements-text">Text</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="page__body-trending">
+                        <h2>Trending</h2>
+                        <div class="card__trending-wrapper">
+                            <div class="card__trending">
+                                <img class="card__trending-img" />
+                                <div class="card__trending-body">
+                                    <h3 class="card__trending-title">
+                                        @userOther
+                                    </h3>
+                                    <p class="card__trending-text">
+                                        Project Name
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </main>
+    </body>
+</html>
