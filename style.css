@@ -159,6 +159,7 @@ h1 {
     grid-template-rows: auto auto;
     gap: 1rem;
     height: 100vh;
+    overflow: scroll;
 }
 .title {
     margin: 1rem 0;
@@ -192,6 +193,9 @@ h1 {
     flex-direction: column;
     gap: 1rem;
 }
+.card__projects-text {
+    min-height: 150px;
+}
 .card__projects-actions {
     align-self: end;
     display: flex;
@@ -214,7 +218,8 @@ h1 {
     cursor: pointer;
 }
 
-.card__annoucements-wrapper {
+.card__annoucements-wrapper,
+.card__trending-wrapper {
     border-radius: 12px;
     padding: 2rem;
     background: #fff;
@@ -229,4 +234,9 @@ h1 {
 }
 .card__annoucements:not(:last-child) {
     border-bottom: 1px solid #ccc;
+}
+
+.card__trending {
+    display: flex;
+    gap: 1rem;
 }
