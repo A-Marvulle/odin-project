@@ -18,18 +18,20 @@ ul > li {
 }
 body {
     width: 100%;
-    height: 100vh;
-    overflow: hidden;
+    min-height: 100vh;
 }
 main {
     display: grid;
-    height: 100%;
+    min-height: 100vh;
     grid-template-columns: 15% 85%;
 }
 aside {
     background: #0075d5;
     color: #f0f0f0;
     padding: 0 1rem;
+    position: sticky;
+    top: 0;
+    height: 100dvh;
 }
 article > section {
     padding: 0 4rem;
@@ -90,6 +92,8 @@ h1 {
     background: #f0f0f0;
     padding-top: 2rem;
     padding-bottom: 2rem;
+    position: sticky;
+    top: 0;
 }
 .search__container {
     display: flex;
@@ -149,12 +153,15 @@ h1 {
 
 .page__body {
     background: #f0f7ff;
-    height: 100%;
     padding-top: 1rem;
     display: grid;
     grid-template-columns: 2fr 1fr;
     grid-template-rows: auto auto;
     gap: 1rem;
+    height: 100vh;
+}
+.title {
+    margin: 1rem 0;
 }
 
 .page__body-projects {
@@ -170,9 +177,6 @@ h1 {
 .page__body-trending {
     grid-column: 2;
     grid-row: 2;
-}
-.projects__title {
-    margin: 1rem 0;
 }
 .page__body-projects-inner {
     display: grid;
@@ -208,4 +212,21 @@ h1 {
     background: #0075d5;
     color: #fff;
     cursor: pointer;
+}
+
+.card__annoucements-wrapper {
+    border-radius: 12px;
+    padding: 2rem;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    height: 400px;
+    overflow: scroll;
+}
+.card__annoucements {
+    padding-block: 1.5rem;
+}
+.card__annoucements:not(:last-child) {
+    border-bottom: 1px solid #ccc;
 }
