@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Library</title>
+        <script src="main.js" defer></script>
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <h1>Library Project</h1>
+
+                <label class="btn btn__primary" for="modalBook">+ Book</label>
+            </nav>
+        </header>
+        <main>
+            <section class="book__grid"></section>
+
+            <input
+                type="checkbox"
+                id="modalBook"
+                class="modal-toggle"
+                aria-hidden="true"
+            />
+            <div
+                class="modal-overlay"
+                role="dialog"
+                aria-modal="true"
+                aria-label="Create Book"
+            >
+                <label
+                    for="modalBook"
+                    class="modal-backdrop"
+                    aria-label="Fechar modal"
+                ></label>
+                <div class="modal-card">
+                    <label
+                        for="modalBook"
+                        class="btn btn__close-modal"
+                        aria-label="Fechar"
+                        >x</label
+                    >
+                    <h2>Add a Book</h2>
+                    <form id="createBook">
+                        <div class="form__control">
+                            <label for="bookTitle">Title</label>
+                            <input
+                                type="text"
+                                name="bookTitle"
+                                id="bookTitle"
+                                required
+                            />
+                        </div>
+
+                        <div class="form__control">
+                            <label for="bookAuthor">Author</label>
+                            <input
+                                type="text"
+                                name="bookAuthor"
+                                id="bookAuthor"
+                                required
+                            />
+                        </div>
+                        <div class="form__control">
+                            <label for="bookPages">Pages</label>
+                            <input
+                                type="number"
+                                min="0"
+                                name="bookPages"
+                                id="bookPages"
+                                required
+                            />
+                        </div>
+                        <div class="form__control form__control-check">
+                            <input
+                                type="checkbox"
+                                id="bookRead"
+                                name="bookRead"
+                            />
+                            <label for="bookRead">Read it?</label>
+                        </div>
+
+                        <button
+                            id="sendForm"
+                            class="btn btn__primary"
+                            type="submit"
+                        >
+                            Add Book
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
